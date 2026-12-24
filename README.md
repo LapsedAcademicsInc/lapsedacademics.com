@@ -10,7 +10,7 @@ All owl illustrations come from the Google Drive `Owls` folder, resized and conv
 
 - **Center hero:** `together-coffee.webp` (`LA-OWL-Together-CoffeeToast.png`, 960×960)
 - **Left wing:** `chess.webp`, `skyoracle.webp`, `programmer.webp`, `calligrapher.webp` (512×512)
-- **Right wing:** `opera.webp`, `piano.webp`, `chef.webp`, `gardener.webp` (512×512)
+- **Right wing:** `opera.webp`, `piano.webp`, `conductor.webp`, `singing-lesson.webp` (512×512)
 
 ## Deploying on Cloudflare Pages
 
